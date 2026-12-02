@@ -137,13 +137,13 @@ function App() {
           <div className="about-grid">
             <div className="about-copy">
               <SectionLabel number="02" eyebrow="The person behind the pastry" title="About me" />
-              <p className="lead-copy">A pastry professional with seven years of experience across Tunisia and Saudi Arabia, bringing quiet precision and a strong sense of finish to every service.</p>
+              <p className="lead-copy">A pastry professional with five years of experience across Tunisia and Saudi Arabia, bringing quiet precision and a strong sense of finish to every service.</p>
               <p className="body-copy">Mohamed Haddad works across pastry preparation, plated desserts, celebration cakes and hospitality production. His approach is rooted in quality, consistency and the belief that a dessert should be as memorable to look at as it is to taste.</p>
               <button className="text-link" onClick={() => scrollTo('contact')}>Start a conversation <Icon name="arrow" size={16} /></button>
             </div>
             <div className="about-visual"><img src={image(45)} alt="Dessert selection prepared for hospitality service" /><div className="about-caption"><span>Selected work</span><strong>Details that<br />speak for themselves.</strong></div></div>
           </div>
-          <div className="stat-row"><div><strong>07</strong><span>Years of<br />experience</span></div><div><strong>02</strong><span>Markets<br />served</span></div><div><strong>04</strong><span>Hospitality<br />experiences</span></div><div><strong>01</strong><span>Clear standard:<br />excellence</span></div></div>
+          <div className="stat-row"><div><strong>05</strong><span>Years of<br />experience</span></div><div><strong>02</strong><span>Markets<br />served</span></div><div><strong>04</strong><span>Hospitality<br />experiences</span></div><div><strong>01</strong><span>Clear standard:<br />excellence</span></div></div>
         </section>
 
         <section className="journey page-section dark-section" id="journey">
